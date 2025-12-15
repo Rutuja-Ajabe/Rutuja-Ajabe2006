@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0c10;
+      color: #c5c6c7;
+      line-height: 1.6;
+    }
+    header {
+      background: #1f2833;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      color: #66fcf1;
+      margin: 0;
+    }
+    nav a {
+      color: #c5c6c7;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #66fcf1;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section h2 {
+      color: #66fcf1;
+      margin-bottom: 20px;
+    }
+    .planet-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .planet {
+      background: #1f2833;
+      padding: 15px;
+      border-radius: 10px;
+      width: 220px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .planet:hover {
+      transform: scale(1.05);
+    }
+    .planet img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .gallery img {
+      width: 250px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.1);
+    }
+    .video-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    iframe {
+      border: none;
+      border-radius: 10px;
+    }
+    footer {
+      background: #1f2833;
+      text-align: center;
+      padding: 15px;
+      color: #c5c6c7;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Solar System</h1>
+    <nav>
+      <a href="#sun">Sun</a>
+      <a href="#planets">Planets</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#videos">Videos</a>
+    </nav>
+  </header>
+
+  <section id="sun">
+    <h2>Our Star: The Sun</h2>
+    <p>The Sun is the heart of our solar system, providing light and energy to all planets.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg" alt="Sun" width="400">
+  </section>
+  <pre>
+                          The Solar System is our star system, centered around the Sun, containing eight planets (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune),<br>                        dwarf planets like Pluto, moons, asteroids, and comets, all bound by gravity within the Milky Way galaxy. <br>                        Formed from a collapsing nebula about 4.6 billion years ago, it's mostly empty space, with the Sun holding over 99.8% of <br>                      the system's mass, dictating orbits, rotations, and the seasons we experience on Earth.  
+</pre>
+  <section id="planets">
+    <h2>Planets</h2>
+    <div class="planet-grid">
+      <div class="planet">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="Earth">
+        <h3>Earth</h3>
+        <p>Our home planet, the only known world with life.</p>
+      </div>
+      <div class="planet">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars">
+        <h3>Mars</h3>
+        <p>The Red Planet, famous for its dusty landscapes.</p>
+      </div>
+      <div class="planet">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" alt="Jupiter">
+        <h3>Jupiter</h3>
+        <p>The largest planet, known for its Great Red Spot.</p>
+      </div>
+      <div class="planet">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturn">
+        <h3>Saturn</h3>
+        <p>Famous for its beautiful rings made of ice and rock.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg" alt="Uranus">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg" alt="Neptune">
+      <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:224,cw:576,ch:576,q:80,w:576/fjbeeRiPRQjQNhizwy7cWX.jpg" alt="Mercury">
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>Videos</h2>
+    <div class="video-container">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/libKVRa01L8" 
+        title="NASA Solar System Tour" allowfullscreen></iframe>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/mQrlgH97v94" 
+        title="Journey Through the Solar System" allowfullscreen></iframe>
+    </div>
+  </section>
+  <footer>
+    <p>© 2025 Solar System Project | Designed with HTML & CSS</p>
+  </footer>
+</body>
+</html>
